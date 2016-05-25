@@ -4,7 +4,7 @@ Let's clarify some concepts:
 
 | concept              | description                                                 | language    | source                                     |
 |----------------------|-------------------------------------------------------------|-------------|--------------------------------------------|
-| Gearpump             | a real-time big data streaming engine                       | Java, Scala | http://www.gearpump.io/                    |
+| Gearpump             | a real-time big data streaming engine                       | Java, Scala |http://gearpump.apache.org             
 | Gearpump application | application for Gearpump which describes engine's behaviour | Java        | iotanalytics-gearpump-rule-engine/src      |
 | Deployer             | responsible for pushing a Gearpump application to Gearpump  | Python      | iotanalytics-gearpump-rule-engine/deployer |
 
