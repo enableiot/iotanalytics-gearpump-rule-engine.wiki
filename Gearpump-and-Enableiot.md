@@ -1,4 +1,4 @@
-This page describes how Enableiot is connected with Gearpump, how application is deployed and communication between each other.
+This page describes how Enableiot is connected with Apache Gearpump, how application is deployed and communication between each other.
 
 Let's clarify some concepts:
 
@@ -19,7 +19,7 @@ Gearpump application communicates with Iot Analytics using dashboard's endpoints
 * getting rules
 * sending alerts
 
-**Receiving observations sent by devices** are done by consuming data from Kafka. Devices send data to dashboard which then sends data to backend and kafka instance. Gearpump application reads data from Kafka subscribing specific topic.
+**Receiving observations sent by devices** are done by consuming data from Kafka. Devices send data to dashboard which then sends data to backend and kafka instance. The Gearpump application reads data from Kafka subscribing specific topic.
 
 **Getting rules** are done by sending GET requests to dashboard.
 
